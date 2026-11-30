@@ -13,6 +13,10 @@ Skip itself C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.2110.6-0\MsM
 ---
 
  Win7 administrator command prompt - instead of hitting the Enter key, use
+ %LOCALAPPDATA%\Packages\Microsoft.BingWallpaper_8wekyb3d8bbwe\LocalState\images\Bing
+
+ ---
+
  Ctrl+Shift + Enter
 
 May have to use the Start search box, then type cmd (instead of Run dialog box)

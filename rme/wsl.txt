@@ -1,3 +1,10 @@
+PS C:\Users\bheck> wsl --list --verbose
+  NAME      STATE           VERSION
+* Ubuntu    Running         2
+PS C:\Users\bheck> wsl --shutdown
+PS C:\Users\bheck> wsl --export Ubuntu c:\temp\jammy_distro_bak.tar
+
+$ sudo do-release-upgrade
 
 ---
 
